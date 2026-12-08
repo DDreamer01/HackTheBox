@@ -1,5 +1,9 @@
 # HackTheBox Writeups & Notes
 
+<p align="center">
+  <img src="./screenshots/hackthebox-banner.png" alt="HackTheBox" width="600" />
+</p>
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/Platform-Hack%20The%20Box-9FEF00.svg?logo=hackthebox&logoColor=white)
 ![CJCA](https://img.shields.io/badge/CJCA%20Path-92%25-blue.svg)
