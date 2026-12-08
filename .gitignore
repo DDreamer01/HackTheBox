@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.obsidian/workspace*.json
+scans/
+loot/
+*.nmap
+*.gnmap
+*.xml
