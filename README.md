@@ -33,6 +33,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | **Busqueda** | Easy | Searchor 2.4.0 command injection → leaked git remote creds → relative-path `sudo` Python script | [busqueda.md](./machines/linux/easy/busqueda.md) | [Web](https://imagitech.online/writeups/hackthebox/busqueda) |
 | **Photobomb** | Easy | Credentials in JS → blind command injection in `filetype` → `PATH` hijack via `sudo` | [photobomb.md](./machines/linux/easy/photobomb.md) | [Web](https://imagitech.online/writeups/hackthebox/photobomb) |
 | **Sau** | Easy | Request-Baskets SSRF (`CVE-2023-27163`) → Maltrail RCE → `systemctl` (`CVE-2023-26604`) | [sau.md](./machines/linux/easy/sau.md) | [Web](https://imagitech.online/writeups/hackthebox/sau) |
+| **Secret** | Easy | `/download/files.zip` `.git` `TOKEN_SECRET` leak → JWT forgery → `/api/logs` RCE → `/opt/count` core dump | [secret.md](./machines/linux/easy/secret.md) | [Web](https://imagitech.online/writeups/hackthebox/secret) |
 | **Pilgrimage** | Medium | Exposed `.git` → ImageMagick `CVE-2022-44268` SQLite read → `CVE-2022-4510` `binwalk` RCE | [pilgrimage.md](./machines/linux/medium/pilgrimage.md) | [Web](https://imagitech.online/writeups/hackthebox/pilgrimage) |
 | **Topology** | Medium | LaTeX `\lstinputlisting` LFI → `.htpasswd` crack → `gnuplot` `.plt` cron job | [topology.md](./machines/linux/medium/topology.md) | [Web](https://imagitech.online/writeups/hackthebox/topology) |
 
