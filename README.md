@@ -30,6 +30,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | Machine | Difficulty | Key Attack Path | Writeup | Web |
 | :--- | :--- | :--- | :--- | :--- |
 | **Cap** | Easy | IDOR on `/data/<id>` PCAP leak → FTP/SSH creds → `python3.8` `cap_setuid` | [cap.md](./machines/linux/easy/cap.md) | [Web](https://imagitech.online/writeups/hackthebox/cap) |
+| **OpenAdmin** | Easy | OpenNetAdmin 18.1.1 RCE (`CVE-2019-25065`) → SSH port forward → `john` key crack → `sudo nano` | [openadmin.md](./machines/linux/easy/openadmin.md) | — |
 | **Busqueda** | Easy | Searchor 2.4.0 command injection → leaked git remote creds → relative-path `sudo` Python script | [busqueda.md](./machines/linux/easy/busqueda.md) | [Web](https://imagitech.online/writeups/hackthebox/busqueda) |
 | **Photobomb** | Easy | Credentials in JS → blind command injection in `filetype` → `PATH` hijack via `sudo` | [photobomb.md](./machines/linux/easy/photobomb.md) | [Web](https://imagitech.online/writeups/hackthebox/photobomb) |
 | **Sau** | Easy | Request-Baskets SSRF (`CVE-2023-27163`) → Maltrail RCE → `systemctl` (`CVE-2023-26604`) | [sau.md](./machines/linux/easy/sau.md) | [Web](https://imagitech.online/writeups/hackthebox/sau) |
