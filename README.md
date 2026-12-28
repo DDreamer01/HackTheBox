@@ -45,6 +45,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | Machine | Difficulty | Key Attack Path | Writeup | Web |
 | :--- | :--- | :--- | :--- | :--- |
 | **Return** | Easy | Printer admin panel → LDAP server passback capture → `Server Operators` binary hijack | [return.md](./machines/windows/easy/return.md) | [Web](https://imagitech.online/writeups/hackthebox/return) |
+| **Sauna** | Easy | `kerbrute` user enum → AS-REP Roasting (`fsmith`) → AutoLogon creds (`svc_loanmanager`) → DCSync + Pass-the-Hash | [sauna.md](./machines/windows/easy/sauna.md) | — |
 
 ---
 
