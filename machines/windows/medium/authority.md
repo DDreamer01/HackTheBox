@@ -1,4 +1,4 @@
-# AUTHORITY
+# Authority
 
 [Machine link](https://app.hackthebox.com/machines/Authority)
 
@@ -347,7 +347,7 @@ connect to [10.10.15.70] from (UNKNOWN) [10.129.9.105] 62472
 
 **ans:** `lDaP_1n_th3_cle4r!`
 
-### Task 6 — User Flag
+### Task 6: User Flag
 
 **Submit the flag located on the svc_ldap user's desktop.**
 
@@ -397,7 +397,7 @@ Mode                LastWriteTime         Length Name
 
 
 *Evil-WinRM* PS C:\Users\svc_ldap\Desktop> type user.txt
-b61c07d22afea467e950b3a3686ca685
+b61c…a685
 ```
 
 ### Task 7
@@ -549,6 +549,8 @@ Administrator:des-cbc-md5:8ad3d50efed66b16
 [*] Cleaning up...
 ```
 
+**ans:** `6961f422924da90a6928197429eea4ed`
+
 ### Root Flag
 
 ```console
@@ -582,5 +584,5 @@ Mode                LastWriteTime         Length Name
 
 
 *Evil-WinRM* PS C:\Users\Administrator\Desktop> type root.txt
-541d69991130c6b10ba7261c36ae0043
+541d…0043
 ```

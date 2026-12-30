@@ -49,6 +49,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | **Active** | Easy | Anonymous SMB `Replication` → GPP `Groups.xml` `cpassword` decrypt (`SVC_TGS`) → Kerberoasting (`Administrator`) | [active.md](./machines/windows/easy/active.md) | — |
 | **Forest** | Easy | `rpcclient` enum → AS-REP Roasting (`svc-alfresco`) → `Account Operators` → `Exchange Windows Permissions` `WriteDACL` → `DCSync` + PtH | [forest.md](./machines/windows/easy/forest.md) | — |
 | **Escape** | Medium | Guest SMB `Public` PDF creds → MSSQL `xp_dirtree` NTLM coercion → `ERRORLOG.BAK` creds → ADCS `ESC1` (`UserAuthentication`) → PtH | [escape.md](./machines/windows/medium/escape.md) | — |
+| **Authority** | Medium | Unauthenticated SMB Ansible Vault → PWM LDAP bind leak → ADCS `CorpVPN` via machine account → `LDAPS` shell `grant_control` → `DCSync` + PtH | [authority.md](./machines/windows/medium/authority.md) | — |
 
 ---
 
