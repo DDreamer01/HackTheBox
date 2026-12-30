@@ -48,6 +48,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | **Sauna** | Easy | `kerbrute` user enum → AS-REP Roasting (`fsmith`) → AutoLogon creds (`svc_loanmanager`) → DCSync + Pass-the-Hash | [sauna.md](./machines/windows/easy/sauna.md) | — |
 | **Active** | Easy | Anonymous SMB `Replication` → GPP `Groups.xml` `cpassword` decrypt (`SVC_TGS`) → Kerberoasting (`Administrator`) | [active.md](./machines/windows/easy/active.md) | — |
 | **Forest** | Easy | `rpcclient` enum → AS-REP Roasting (`svc-alfresco`) → `Account Operators` → `Exchange Windows Permissions` `WriteDACL` → `DCSync` + PtH | [forest.md](./machines/windows/easy/forest.md) | — |
+| **Escape** | Medium | Guest SMB `Public` PDF creds → MSSQL `xp_dirtree` NTLM coercion → `ERRORLOG.BAK` creds → ADCS `ESC1` (`UserAuthentication`) → PtH | [escape.md](./machines/windows/medium/escape.md) | — |
 
 ---
 
@@ -80,7 +81,7 @@ HackTheBox/
 ├── machines/
 │   ├── TEMPLATE.md
 │   ├── linux/{easy,medium}/
-│   └── windows/easy/
+│   └── windows/{easy,medium}/
 ├── starting-point/
 │   ├── README.md
 │   ├── tier-0/   # Explosion, Preignition, Mongod, Synced
