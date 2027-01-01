@@ -30,9 +30,9 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | Machine | Difficulty | Key Attack Path | Writeup | Web |
 | :--- | :--- | :--- | :--- | :--- |
 | **Cap** | Easy | IDOR on `/data/<id>` PCAP leak → FTP/SSH creds → `python3.8` `cap_setuid` | [cap.md](./machines/linux/easy/cap.md) | [Web](https://imagitech.online/writeups/hackthebox/cap) |
-| **OpenAdmin** | Easy | OpenNetAdmin 18.1.1 RCE (`CVE-2019-25065`) → SSH port forward → `john` key crack → `sudo nano` | [openadmin.md](./machines/linux/easy/openadmin.md) | — |
-| **Soccer** | Easy | Tiny File Manager RCE (`CVE-2021-45010`) → WebSocket blind SQLi → `doas` `dstat` Python plugin | [soccer.md](./machines/linux/easy/soccer.md) | — |
-| **Format** | Easy | Nginx→Redis Unix socket SSRF → PHP directory traversal RCE → Redis creds → Python `str.format()` injection | [format.md](./machines/linux/easy/format.md) | — |
+| **OpenAdmin** | Easy | OpenNetAdmin 18.1.1 RCE (`CVE-2019-25065`) → SSH port forward → `john` key crack → `sudo nano` | [openadmin.md](./machines/linux/easy/openadmin.md) | [Web](https://imagitech.online/writeups/hackthebox/openadmin) |
+| **Soccer** | Easy | Tiny File Manager RCE (`CVE-2021-45010`) → WebSocket blind SQLi → `doas` `dstat` Python plugin | [soccer.md](./machines/linux/easy/soccer.md) | [Web](https://imagitech.online/writeups/hackthebox/soccer) |
+| **Format** | Easy | Nginx→Redis Unix socket SSRF → PHP directory traversal RCE → Redis creds → Python `str.format()` injection | [format.md](./machines/linux/easy/format.md) | [Web](https://imagitech.online/writeups/hackthebox/format) |
 | **Busqueda** | Easy | Searchor 2.4.0 command injection → leaked git remote creds → relative-path `sudo` Python script | [busqueda.md](./machines/linux/easy/busqueda.md) | [Web](https://imagitech.online/writeups/hackthebox/busqueda) |
 | **Photobomb** | Easy | Credentials in JS → blind command injection in `filetype` → `PATH` hijack via `sudo` | [photobomb.md](./machines/linux/easy/photobomb.md) | [Web](https://imagitech.online/writeups/hackthebox/photobomb) |
 | **Sau** | Easy | Request-Baskets SSRF (`CVE-2023-27163`) → Maltrail RCE → `systemctl` (`CVE-2023-26604`) | [sau.md](./machines/linux/easy/sau.md) | [Web](https://imagitech.online/writeups/hackthebox/sau) |
@@ -45,13 +45,13 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | Machine | Difficulty | Key Attack Path | Writeup | Web |
 | :--- | :--- | :--- | :--- | :--- |
 | **Return** | Easy | Printer admin panel → LDAP server passback capture → `Server Operators` binary hijack | [return.md](./machines/windows/easy/return.md) | [Web](https://imagitech.online/writeups/hackthebox/return) |
-| **Sauna** | Easy | `kerbrute` user enum → AS-REP Roasting (`fsmith`) → AutoLogon creds (`svc_loanmanager`) → DCSync + Pass-the-Hash | [sauna.md](./machines/windows/easy/sauna.md) | — |
-| **Active** | Easy | Anonymous SMB `Replication` → GPP `Groups.xml` `cpassword` decrypt (`SVC_TGS`) → Kerberoasting (`Administrator`) | [active.md](./machines/windows/easy/active.md) | — |
-| **Forest** | Easy | `rpcclient` enum → AS-REP Roasting (`svc-alfresco`) → `Account Operators` → `Exchange Windows Permissions` `WriteDACL` → `DCSync` + PtH | [forest.md](./machines/windows/easy/forest.md) | — |
-| **Escape** | Medium | Guest SMB `Public` PDF creds → MSSQL `xp_dirtree` NTLM coercion → `ERRORLOG.BAK` creds → ADCS `ESC1` (`UserAuthentication`) → PtH | [escape.md](./machines/windows/medium/escape.md) | — |
-| **Authority** | Medium | Unauthenticated SMB Ansible Vault → PWM LDAP bind leak → ADCS `CorpVPN` via machine account → `LDAPS` shell `grant_control` → `DCSync` + PtH | [authority.md](./machines/windows/medium/authority.md) | — |
-| **Manager** | Medium | RID cycling + password spray (`operator`) → MSSQL `xp_dirtree` backup `.old-conf.xml` (`raven`) → AD CS `ESC7` (`ManageCA` → `SubCA`) → PKINIT + PtH | [manager.md](./machines/windows/medium/manager.md) | — |
-| **Intelligence** | Medium | PDF scrape + metadata enum (`PyPDF2`) → default password spray (`tiffany.molina`) → `dnstool.py` + `downdetector.ps1` coercion (`ted.graves`) → `gMSADumper` (`svc_int$`) → Constrained Delegation (`S4U2`) + `wmiexec.py -k` | [intelligence.md](./machines/windows/medium/intelligence.md) | — |
+| **Sauna** | Easy | `kerbrute` user enum → AS-REP Roasting (`fsmith`) → AutoLogon creds (`svc_loanmanager`) → DCSync + Pass-the-Hash | [sauna.md](./machines/windows/easy/sauna.md) | [Web](https://imagitech.online/writeups/hackthebox/sauna) |
+| **Active** | Easy | Anonymous SMB `Replication` → GPP `Groups.xml` `cpassword` decrypt (`SVC_TGS`) → Kerberoasting (`Administrator`) | [active.md](./machines/windows/easy/active.md) | [Web](https://imagitech.online/writeups/hackthebox/active) |
+| **Forest** | Easy | `rpcclient` enum → AS-REP Roasting (`svc-alfresco`) → `Account Operators` → `Exchange Windows Permissions` `WriteDACL` → `DCSync` + PtH | [forest.md](./machines/windows/easy/forest.md) | [Web](https://imagitech.online/writeups/hackthebox/forest) |
+| **Escape** | Medium | Guest SMB `Public` PDF creds → MSSQL `xp_dirtree` NTLM coercion → `ERRORLOG.BAK` creds → ADCS `ESC1` (`UserAuthentication`) → PtH | [escape.md](./machines/windows/medium/escape.md) | [Web](https://imagitech.online/writeups/hackthebox/escape) |
+| **Authority** | Medium | Unauthenticated SMB Ansible Vault → PWM LDAP bind leak → ADCS `CorpVPN` via machine account → `LDAPS` shell `grant_control` → `DCSync` + PtH | [authority.md](./machines/windows/medium/authority.md) | [Web](https://imagitech.online/writeups/hackthebox/authority) |
+| **Manager** | Medium | RID cycling + password spray (`operator`) → MSSQL `xp_dirtree` backup `.old-conf.xml` (`raven`) → AD CS `ESC7` (`ManageCA` → `SubCA`) → PKINIT + PtH | [manager.md](./machines/windows/medium/manager.md) | [Web](https://imagitech.online/writeups/hackthebox/manager) |
+| **Intelligence** | Medium | PDF scrape + metadata enum (`PyPDF2`) → default password spray (`tiffany.molina`) → `dnstool.py` + `downdetector.ps1` coercion (`ted.graves`) → `gMSADumper` (`svc_int$`) → Constrained Delegation (`S4U2`) + `wmiexec.py -k` | [intelligence.md](./machines/windows/medium/intelligence.md) | [Web](https://imagitech.online/writeups/hackthebox/intelligence) |
 
 ---
 
