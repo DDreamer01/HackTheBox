@@ -51,6 +51,7 @@ Personal archive of **Hack The Box** machine walkthroughs, Starting Point labs, 
 | **Escape** | Medium | Guest SMB `Public` PDF creds → MSSQL `xp_dirtree` NTLM coercion → `ERRORLOG.BAK` creds → ADCS `ESC1` (`UserAuthentication`) → PtH | [escape.md](./machines/windows/medium/escape.md) | — |
 | **Authority** | Medium | Unauthenticated SMB Ansible Vault → PWM LDAP bind leak → ADCS `CorpVPN` via machine account → `LDAPS` shell `grant_control` → `DCSync` + PtH | [authority.md](./machines/windows/medium/authority.md) | — |
 | **Manager** | Medium | RID cycling + password spray (`operator`) → MSSQL `xp_dirtree` backup `.old-conf.xml` (`raven`) → AD CS `ESC7` (`ManageCA` → `SubCA`) → PKINIT + PtH | [manager.md](./machines/windows/medium/manager.md) | — |
+| **Intelligence** | Medium | PDF scrape + metadata enum (`PyPDF2`) → default password spray (`tiffany.molina`) → `dnstool.py` + `downdetector.ps1` coercion (`ted.graves`) → `gMSADumper` (`svc_int$`) → Constrained Delegation (`S4U2`) + `wmiexec.py -k` | [intelligence.md](./machines/windows/medium/intelligence.md) | — |
 
 ---
 
